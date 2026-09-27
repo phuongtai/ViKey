@@ -97,6 +97,7 @@ func undoByRepeatingKey() {
     #expect(telex("ass") == "as")
     #expect(telex("Sess") == "Ses")
     #expect(telex("tess") == "tes")
+    #expect(telex("ress") == "res")
 }
 
 // MARK: - Từ thật
